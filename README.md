@@ -54,24 +54,23 @@ The application uses the following MongoDB collections:
 ### Payment Routes (`/api/payments`)
 - `POST /process`: Mock payment processor
 
-## 💻 Installation & Setup
-1. **Clone the repository**
-2. **Setup Server**
-   ```bash
-   cd server
-   npm install
-   ```
-   Create a `.env` file in `server/` with:
-   ```
-   PORT=5000
-   MONGODB_URI=mongodb://127.0.0.1:27017/travel_agency
-   JWT_SECRET=your_jwt_secret
-   ```
-   Start the server: `npm run dev`
+## 💻 Installation & Setup (How to Run)
+To run this full-stack application, you must run the Backend and Frontend simultaneously in **two separate terminal windows**.
 
-3. **Setup Client**
-   ```bash
-   cd client
-   npm install
-   npm run dev
-   ```
+### 1️⃣ Start the Backend Server
+Open your first terminal window, navigate into the project folder, and run:
+```bash
+cd server
+npm install
+npm run dev
+```
+*(Note: Make sure you have created a `.env` file inside the `server` folder using the `server/.env.example` template).*
+
+### 2️⃣ Start the Frontend Client
+Open a **new, second terminal window**, navigate into the project folder, and run:
+```bash
+cd client
+npm install
+npm run dev
+```
+*(Once it starts, Vite will give you a local URL like `http://localhost:5173`. Ctrl+Click it to open the website in your browser!)*
