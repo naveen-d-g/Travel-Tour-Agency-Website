@@ -8,7 +8,7 @@ const Navbar = () => {
       <div className="container nav-container">
         <Link to="/" className="nav-logo">
           <Compass size={32} color="var(--accent)" />
-          <span>Wanderlust</span>
+          <span>Anethix Travel</span>
         </Link>
         <div className="nav-links">
           <Link to="/" className="nav-link">Home</Link>
